@@ -1,0 +1,12 @@
+{
+  "name": "gitenko",
+  "owner": { "name": "Vladislav Didenko" },
+  "description": "Gitenko, a Git pane for Claude Code.",
+  "plugins": [
+    {
+      "name": "gitenko",
+      "source": "./",
+      "description": "A Git pane beside the chat for reviewing, staging and committing changes."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "gitenko",
+  "displayName": "Gitenko",
+  "version": "0.1.0",
+  "description": "A Git pane beside the chat: review staged, changed and untracked files with syntax-highlighted diffs, stage, unstage or discard them, then commit and push.",
+  "author": { "name": "Vladislav Didenko" },
+  "homepage": "https://github.com/Didenko17/gitenko",
+  "repository": "https://github.com/Didenko17/gitenko",
+  "license": "MIT",
+  "keywords": ["git", "diff", "source-control", "pane", "code-review"],
+  "icon": "./assets/icon.png",
+  "types": "./types/index.d.ts"
+}
